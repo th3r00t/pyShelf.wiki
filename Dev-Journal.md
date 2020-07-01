@@ -43,7 +43,7 @@ store it in hidden values. Then we've got outward facing data so we have to be s
 that we are only sending safe datum, and havent left any loopholes where a malicious
 user could exploit the system.
 
-The following is the python handling what we just talked about.
+The following is the python (WIP) handling what we just talked about.
 
 ```def payload(request, query, _set, _limit, _order):
     """
