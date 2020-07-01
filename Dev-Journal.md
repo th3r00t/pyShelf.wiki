@@ -98,3 +98,5 @@ be a developer. In reality that piece of code along with supporting
 and dependant HTML CSS & JavaScript & SQl took about 12 hours of development and debugging,
 (keep in mind the distraction of 3 kids {1 of whom is 2 lol}) and you have a day in the
 life of this open source developer :)
+
+![Dev Screenshot](https://raw.githubusercontent.com/th3r00t/pyShelf/6afebdf8ebac4a2d520b4a9b4db8a85b15078107/src/interface/static/img/dev-screenshot_1.png)
